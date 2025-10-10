@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.tete{
+        display: flex;
+    align-items: center;
+    align-content: center;
+    background-color: rgb(244, 168, 28);
+    height: 80px;
+}
+.haut1{
+    display: flex;
+    align-items:center;
+}
+.haut2{
+    display:flex;
+    align-items: center;
+}
+.haut1 p{
+    font-size: 30px;
+    margin-right: 20px;
+    margin-left: 10px;
+}
+.haut2 p{
+    font-size: 25px;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+.corps{
+    margin: 15px;
+}
+.ajout {
+    position:fixed;
+    right : 150px;
+    bottom: 100px;
+    display : flex;
+}
+.modal{
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    display:none;
+    position:fixed;
+}
+.modalcontent{
+    background:white;
+    margin: 15% auto;
+    padding:20px;
+    width:50%;
+}
+.textenote{
+    width:100%;
+    height: 180px;
+    padding:16px;
+    border:2px solid #dda10b;
+    font-size: 16px;
+    line-height: 1.5;
+    resize:vertical;
+    background-color: blanchedalmond;
+    margin-bottom: 20px;
+}

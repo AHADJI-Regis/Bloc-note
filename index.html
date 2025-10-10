@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AREY-BlocNote</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tete">
+        <div class="haut1">
+            <p>☰</p>
+            <h1>Mes notes</h1>
+        </div>
+        <div class="haut2">
+            <p>🔍</p>
+            <p>📅</p>
+        </div>
+    </div>
+
+
+    <div id='jmodal' class = "modal">
+        <div class="modalcontent">
+            <button class="fermer" onclick="fermermodal()">Fermer</button>
+            <br>
+            <textarea class="textenote" placeholder="Saisir votre note"></textarea>
+            <button class="save" onclick="ajouternote()">Ajouter</button>
+        </div>
+    </div>
+
+
+    <div class="corps">
+        <nav>
+            <p>Remarques</p>
+            <p>Rappel</p>
+            <p>Signet</p>
+        </nav>
+        <button onclick="ouvrirmodal()" class="ajout">➕</button>
+    </div>
+
+
+    <script>
+        function ouvrirmodal(){
+            document.getElementById('jmodal').style.display='block';
+        }
+        function fermermodal(){
+            document.getElementById('jmodal').style.display='none';
+        }
+        function ajouternote(){
+            const texte = document.querySelector('textarea').value;
+            console.log('Nouvelle note:', texte);
+            fermermodal();
+        }
+    </script>
+</body>
+</html>
