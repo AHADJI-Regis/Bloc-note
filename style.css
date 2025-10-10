@@ -62,3 +62,14 @@ body {
     background-color: blanchedalmond;
     margin-bottom: 20px;
 }
+
+.ajout{
+    background-color: rgb(244, 168, 28);
+    border:none;
+    padding:15px;
+    border-radius:50%;
+    font-size:30px;
+    color:white;
+    box-shadow: 2px 2px 5px grey;
+    cursor:pointer;
+}
