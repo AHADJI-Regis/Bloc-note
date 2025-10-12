@@ -173,21 +173,6 @@ search{
 
 /*media query pour les ecrans de moins de 600px*/
 @media screen and (max-width: 600px) {
-    .tete {
-        flex-direction: column;
-        height: auto;
-        align-items: center;
-        text-align: center;
-        padding: 10px 0;
-    }
-    .haut1, .haut2 {
-        flex-direction: column;
-        margin: 5px 0;
-    }
-    .haut1 p, .haut2 p {
-        margin: 5px 0;
-        font-size: 20px; /* Réduire la taille de la police pour les petits écrans */
-    }
     .modalcontent {
         width: 90%; /* Prendre plus de largeur sur les petits écrans */
     }
