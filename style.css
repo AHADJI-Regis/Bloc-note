@@ -3,12 +3,11 @@ body {
     padding: 0;
 }
 
-.tete{
-        display: flex;
-    align-items: center;
-    align-content: center;
+.tete {
+    display: flex;
     background-color: rgb(244, 168, 28);
     height: 80px;
+    justify-content: space-between;
 }
 .haut1{
     display: flex;
@@ -63,6 +62,38 @@ body {
     margin-bottom: 20px;
 }
 
+.titre-note{
+    padding: 10px;
+    border: 2px solid #dda10b;
+    font-size: 18px;
+    margin-bottom: 10px;
+    background-color: blanchedalmond;
+    border-radius: 5px;
+}
+
+.save{
+    background-color: rgb(244, 168, 28);
+    border:none;
+    padding:10px;
+    border-radius:5px;
+    font-size:20px;
+    color:white;
+    box-shadow: 2px 2px 5px grey;
+    cursor:pointer;
+    margin-right: 10px;
+}
+
+.fermer{
+    background-color: rgb(146, 140, 27);
+    border:none;
+    padding:10px;
+    border-radius:5px;
+    font-size:20px;
+    color:white;
+    box-shadow: 2px 2px 5px grey;
+    cursor:pointer;
+}
+
 .ajout{
     background-color: rgb(244, 168, 28);
     border:none;
@@ -73,3 +104,58 @@ body {
     box-shadow: 2px 2px 5px grey;
     cursor:pointer;
 }
+
+.barre{
+    display:none;
+    position:fixed;
+    background-color: white;
+    border: 2px solid #dda10b;
+    padding: 10px;
+    box-shadow: 2px 2px 5px grey;
+    top:80px;
+    right:0px;
+}
+.menu{
+    display:none;
+    background-color: white ;
+    position : fixed;
+    border: 2px solid #dda10b;
+    padding: 10px;
+    box-shadow: 2px 2px 5px grey;
+    top:80px;
+    left:0px;
+    height: 100%;
+}
+search{
+    margin-left: 15px;
+}
+.afficher-btn {
+    background-color: #89d83f; /* Vert */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 10px; /* Espace avec le bouton supprimer */
+}
+
+.afficher-btn:hover {
+    background-color: #2980b9; /* Bleu plus foncé */
+}
+
+.supprimer {
+    background-color: #e7833ccd; /* Rouge */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.supprimer:hover {
+    background-color: #c0392b; /* Rouge plus foncé */
+}
+
+
