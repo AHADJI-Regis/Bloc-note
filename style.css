@@ -173,19 +173,5 @@ search{
 
 /*media query pour les ecrans de moins de 600px*/
 @media screen and (max-width: 600px) {
-    .modalcontent {
-        width: 90%; /* Prendre plus de largeur sur les petits écrans */
-    }
-    .ajout {
-        right: 20px;
-        bottom: 20px;
-        padding: 10px; /* Réduire la taille du bouton */
-        font-size: 24px; /* Réduire la taille de l'icône */
-    }
-}
-
-        .corps{
-    margin: 10px;
-        }
 
     
