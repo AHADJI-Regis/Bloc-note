@@ -171,7 +171,3 @@ search{
     background-color: #c0392b; /* Rouge plus foncé */
 }
 
-/*media query pour les ecrans de moins de 600px*/
-@media screen and (max-width: 600px) {
-
-    
