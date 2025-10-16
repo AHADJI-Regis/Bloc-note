@@ -172,3 +172,58 @@ search{
     background-color: #c0392b; /* Rouge plus foncé */
 }
 
+/* CORRECTIONS MOBILE */
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #f0f0f0; /* Adaptez à votre couleur */
+}
+
+.tete {
+    width: 100%;
+    max-width: 100%;
+}
+
+.corps {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 10px; /* Petit padding pour éviter le bord à bord */
+}
+
+/* Pour les très petits écrans */
+@media screen and (max-width: 480px) {
+    body {
+        min-width: 320px;
+    }
+    
+    .tete, .corps, #liste-notes {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+    
+    .haut1, .haut2 {
+        width: 100%;
+    }
+    
+    /* Assurez-vous que le bouton d'ajout ne déborde pas */
+    .ajout {
+        right: 10px !important;
+        bottom: 10px !important;
+    }
+}
+
+/* Correction pour le menu latéral */
+.menu {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Empêche les débordements horizontaux */
+.modalcontent, .barre {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 15px;
+}
