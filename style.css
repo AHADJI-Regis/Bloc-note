@@ -194,36 +194,38 @@ body {
 
 /* Pour les très petits écrans */
 @media screen and (max-width: 480px) {
-    body {
-        min-width: 320px;
+    html, body {
+        overflow-x: hidden; /* supprime le scroll horizontal */
+        width: 100vw;
     }
-    
-    .tete, .corps, #liste-notes {
-        padding-left: 5px;
-        padding-right: 5px;
+
+    /* Tous les conteneurs principaux */
+    .corps, .tete, .note-item, .menu, .barre, .modalcontent, .textenote, .titre-note {
+        max-width: 100vw;
+        box-sizing: border-box; /* padding et bordures inclus dans la largeur */
     }
-    
-    .haut1, .haut2 {
+
+    /* S'assurer que les marges ne font pas dépasser l'écran */
+    .note-item, .modalcontent, .barre {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /* Correction pour le menu latéral */
+    .menu {
         width: 100%;
+        max-width: 100%;
     }
-    
-    /* Assurez-vous que le bouton d'ajout ne déborde pas */
-    .ajout {
-        right: 10px !important;
-        bottom: 10px !important;
+
+    /* Correction pour la barre de recherche */
+    .barre {
+        left: 0;
+        right: 0;
     }
-}
 
-/* Correction pour le menu latéral */
-.menu {
-    width: 100%;
-    max-width: 100%;
-}
-
-/* Empêche les débordements horizontaux */
-.modalcontent, .barre {
-    width: 100%;
-    max-width: 100%;
-    margin: 0;
-    padding: 15px;
+    /* Correction pour le modal */
+    .modalcontent {
+        margin: 0 auto;
+        padding: 10px;
+    }
 }
